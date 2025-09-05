@@ -1,0 +1,37 @@
+@import "tailwindcss";
+@import '@fontsource/space-mono';
+
+@theme{
+    --color-body-bg: #C5E4E7;
+    --color-white: #FFFFFF;
+    --color-title: #3D6666;
+    --color-primary: #26C2AE;
+    --color-primary-light: #9FE8DF;
+    --color-text-light: #5E7A7D;
+    --color-text-dark: #00474B;
+    --color-input-bg: #F3F9FA;
+    --color-sm-text: #7F9D9F;
+    --color-red: #E17457;
+    --default-font-family: 'Space Mono', monospace;
+
+}
+@layer base{
+    body{
+        @apply min-h-screen bg-body-bg font-bold text-text-light
+    }
+    #root{
+        @apply min-h-screen flex flex-col justify-center items-center gap-[5.4375rem]
+    }
+}
+
+@layer components{
+    input[type=number]::-webkit-outer-spin-button,
+    input[type=number]::-webkit-inner-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+    }
+
+    input[type=number] {
+        -moz-appearance: textfield;
+    }
+}
