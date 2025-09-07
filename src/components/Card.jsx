@@ -26,7 +26,7 @@ const Card = () => {
   const [peopleError, setPeopleError] = useState(false)
 
   return (
-    <div className='w-full max-w-[57.5rem] bg-white flex justify-between items-center py-[2rem] pl-[3rem] pr-[2rem] rounded-[1.5625rem] max-sm:flex-col'>
+    <div className='w-full max-w-[57.5rem] bg-white flex justify-between items-center gap-[2rem] py-[2rem] pl-[3rem] pr-[2rem] rounded-[1.5625rem] max-sm:flex-col max-sm:rounded-b-none'>
         <div className='flex w-full max-w-[23.6875rem] flex-col gap-[2.5rem]'>
             <InputBill bill={bill} setBill={setBill} billError={billError} setbillError={setbillError}></InputBill>
             <SelectTip tip={tip} setTip={setTip} buttons={buttons} setButtons={setButtons} customTip={customTip} setCustomTip={setCustomTip}></SelectTip>

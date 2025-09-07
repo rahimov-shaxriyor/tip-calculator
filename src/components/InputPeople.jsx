@@ -13,7 +13,7 @@ const InputPeople = ({people, setPeople, peopleError, setPeopleError}) => {
             <label>Number of People</label>
             {peopleError && <span className='text-red'>Can't be zero</span>}
         </div>
-        <input type="number" placeholder='0' value={people} onChange={handleChange} className="bg-input-bg text-text-dark text-[1.5rem] py-[.375rem] px-[1.0625rem] text-right focus:outline-2 focus:outline-primary rounded-[.3125rem] bg-[url('./assets/dollar.svg')] bg-no-repeat bg-[center_left]" />
+        <input type="number" placeholder='0' value={people} onChange={handleChange} className="bg-input-bg text-text-dark text-[1.5rem] py-[.375rem] px-[1.0625rem] text-right focus:outline-2 focus:outline-primary rounded-[.3125rem] bg-[url('./assets/avatar.svg')] bg-no-repeat bg-[center_left]" />
     </div>
   )
 }
